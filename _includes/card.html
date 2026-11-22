@@ -1,0 +1,7 @@
+{% assign p = include.post %}{% assign meses = "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic" | split: "," %}{% assign m = p.date | date: "%-m" | minus: 1 %}
+<a class="card" href="{{ p.url | relative_url }}">
+<span class="pill">{{ p.category | default: "Blog" }}</span>
+<h3>{{ p.title }}</h3>
+<p>{{ p.description | default: p.excerpt | strip_html | truncate: 150 }}</p>
+<span class="date">{{ p.date | date: "%-d" }} {{ meses[m] }} {{ p.date | date: "%Y" }} · Leer →</span>
+</a>

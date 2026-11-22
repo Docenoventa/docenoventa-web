@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
+{% assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}
+{% assign m = page.date | date: "%-m" | minus: 1 %}
+<article>
+<header class="post-hero">
+<div class="wrap narrow">
+<a href="/blog/" class="back">← Blog</a>
+{% if page.category %}<p class="eyebrow">{{ page.category }}</p>{% endif %}
+<h1>{{ page.title }}</h1>
+{% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+<p class="meta">{{ page.date | date: "%-d" }} de {{ meses[m] }} de {{ page.date | date: "%Y" }} · {{ mins }} min de lectura</p>
+</div>
+</header>
+{% if page.image %}<div class="wrap narrow"><img class="cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}"></div>{% endif %}
+<div class="wrap narrow prose">
+{{ content }}
+</div>
+</article>
+{% assign related = site.posts | where_exp: "p", "p.url != page.url" %}
+{% if related.size > 0 %}
+<section class="related">
+<div class="wrap">
+<p class="eyebrow">Sigue leyendo</p>
+<div class="grid">
+{% for post in related limit: 3 %}{% include card.html post=post %}{% endfor %}
+</div>
+</div>
+</section>
+{% endif %}

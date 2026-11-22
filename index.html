@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="es">
 <head>
@@ -8,6 +11,8 @@
 <meta property="og:title" content="Doce Noventa · Comunicación y reputación inteligente">
 <meta property="og:description" content="Construimos, cuidamos y defendemos tu reputación.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://www.docenoventa.com/">
+<link rel="alternate" type="application/rss+xml" title="Blog de Doce Noventa" href="/blog/feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%230E1A2B'/%3E%3Cg fill='none' stroke-width='10' stroke-linecap='round' transform='translate(12 12) scale(.8)'%3E%3Cpath d='M108.3 72.94 A50 50 0 1 1 47.06 11.70' stroke='%23F4F2ED'/%3E%3Cpath d='M60 10 A50 50 0 0 1 110 60' stroke='%23E4572E'/%3E%3Cpath d='M47.69 93.83 A36 36 0 1 1 72.31 93.83' stroke='%23F4F2ED'/%3E%3Cpath d='M71 40.95 A22 22 0 1 1 39.33 52.48' stroke='%23F4F2ED'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +38,7 @@ section{scroll-margin-top:16px}
 <a href="#metodo" style="color: #F4F2ED; text-decoration: none; padding: 12px 0">Método</a>
 <a href="#servicios" style="color: #F4F2ED; text-decoration: none; padding: 12px 0">Servicios</a>
 
+<a href="/blog/" style="color: #F4F2ED; text-decoration: none; padding: 12px 0">Blog</a>
 <a href="#contacto" style="color: #0E1A2B; background: #E4572E; text-decoration: none; padding: 12px 22px">Contáctanos</a>
 </div>
 </nav>
@@ -256,6 +262,28 @@ section{scroll-margin-top:16px}
 <div style="display: flex; gap: 20px"><div style="font-size: 48px; font-weight: 800; line-height: 1; color: #C2410C">1</div><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 700">Reunión de diagnóstico</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4452">Conocemos tu situación, tus objetivos y tus riesgos.</p></div></div>
 <div style="display: flex; gap: 20px"><div style="font-size: 48px; font-weight: 800; line-height: 1; color: #C2410C">2</div><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 700">Propuesta a la medida</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4452">Plan de trabajo con calendario y entregables claros.</p></div></div>
 <div style="display: flex; gap: 20px"><div style="font-size: 48px; font-weight: 800; line-height: 1; color: #C2410C">3</div><div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 700">Ejecución y reportes</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4452">Avance medible, con reportes periódicos de resultados.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="blog" style="padding: 104px max(16px, 4vw); background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<div style="font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #C2410C">Blog</div>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 56px); font-weight: 800; line-height: 1.08; text-wrap: balance">Ideas para cuidar lo que se dice de ti.</h2>
+</div>
+<a href="/blog/" style="font-weight: 700; font-size: 17px; color: #0E1A2B; border: 2px solid #0E1A2B; padding: 14px 24px; text-decoration: none">Ver todos los artículos</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
+{% for post in site.posts limit: 3 %}
+<a href="{{ post.url }}" style="display: flex; flex-direction: column; gap: 14px; background: #F4F2ED; padding: 32px 28px; text-decoration: none; color: #0E1A2B; border-top: 5px solid #E4572E">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #C2410C">{{ post.category }}</span>
+<span style="font-size: 23px; font-weight: 800; line-height: 1.2">{{ post.title }}</span>
+<span style="font-size: 16px; line-height: 1.6; color: #3A4452; flex: 1">{{ post.description | truncate: 140 }}</span>
+<span style="font-size: 14px; font-weight: 700; color: #4E5866">Leer artículo →</span>
+</a>
+{% endfor %}
 </div>
 </div>
 </section>

@@ -1,0 +1,36 @@
+---
+layout: default
+title: Blog
+description: Tendencias, consejos y casos de éxito sobre reputación, comunicación estratégica, manejo de crisis y huella digital para empresas y líderes en México.
+---
+<section class="blog-hero">
+<div class="wrap">
+<p class="eyebrow">Blog</p>
+<h1>Ideas para cuidar lo que se dice de ti.</h1>
+<p class="lede">Tendencias, consejos y casos de éxito sobre reputación, comunicación estratégica y manejo de crisis.</p>
+<div class="filters">
+<a href="#tendencias">Tendencias</a>
+<a href="#consejos">Consejos</a>
+<a href="#casos-de-exito">Casos de éxito</a>
+</div>
+</div>
+</section>
+<section class="list">
+<div class="wrap">
+{% if site.posts.size > 0 %}
+<p class="eyebrow dark" style="margin-bottom:24px">Lo más reciente</p>
+<div class="grid">
+{% for post in site.posts limit: 6 %}{% include card.html post=post %}{% endfor %}
+</div>
+{% assign cats = "Tendencias|tendencias,Consejos|consejos,Casos de éxito|casos-de-exito" | split: "," %}
+{% for c in cats %}{% assign parts = c | split: "|" %}{% assign items = site.posts | where: "category", parts[0] %}
+<div class="group" id="{{ parts[1] }}">
+<h2>{{ parts[0] }}</h2>
+{% if items.size > 0 %}<div class="grid">{% for post in items %}{% include card.html post=post %}{% endfor %}</div>{% else %}<p class="empty">Muy pronto publicaremos artículos en esta sección.</p>{% endif %}
+</div>
+{% endfor %}
+{% else %}
+<p class="empty">Muy pronto publicaremos nuestros primeros artículos.</p>
+{% endif %}
+</div>
+</section>

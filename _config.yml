@@ -1,0 +1,31 @@
+title: Doce Noventa
+tagline: Comunicación y reputación inteligente
+description: Firma de huella digital, comunicación institucional y manejo de crisis para empresas, empresarios y figuras públicas en México.
+url: https://www.docenoventa.com
+baseurl: ""
+lang: es_MX
+locale: es_MX
+timezone: America/Mexico_City
+author: Doce Noventa
+logo: /assets/img/logo.png
+
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - COMO-PUBLICAR.md
