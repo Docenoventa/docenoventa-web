@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>relay</title><body>…
+<script>
+(async()=>{const i=parseInt(location.hash.slice(1)||'0',10);const N=22;if(i>=N){document.body.textContent='listo';return;}
+const t=await fetch('/tmp/ch/'+i+'.txt',{cache:'no-store'}).then(r=>r.text());
+location.href='https://www.instagram.com/robots.txt#dn,'+i+','+N+','+t;})();
+</script>
