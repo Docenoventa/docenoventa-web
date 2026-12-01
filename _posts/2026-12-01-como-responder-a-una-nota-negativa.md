@@ -1,6 +1,7 @@
 ---
 title: "Cómo responder a una nota negativa en medios: guía práctica y cuándo usar el derecho de réplica"
 description: "¿Salió una nota negativa sobre ti o tu empresa? Cómo evaluarla, cuándo responder, qué decir y cómo usar el derecho de réplica sin agrandar el problema."
+date: 2026-12-01 10:00:00 -0600
 category: Consejos
 ---
 

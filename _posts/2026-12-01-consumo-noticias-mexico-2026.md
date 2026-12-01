@@ -1,6 +1,7 @@
 ---
 title: "Consumo de noticias en México 2026: dónde se informa hoy tu audiencia y qué significa para tu reputación"
 description: "Redes y video ya superan a la televisión y la confianza en los medios cae al 31%. Qué cambió en el consumo de noticias en México y cómo adaptar tu estrategia."
+date: 2026-12-01 10:00:00 -0600
 category: Tendencias
 ---
 
