@@ -52,7 +52,7 @@ Una publicación en un medio de renombre se puede compartir en LinkedIn, en tu s
 Estar en medios no significa salir en todos. La clave está en elegir **el medio correcto para el mensaje correcto**:
 
 - **Nacionales de referencia** (El Financiero, El Universal, Reforma, Milenio, Excélsior y, en Jalisco, Mural): ideales para posicionar a una empresa o un líder ante la clase política, empresarial y los propios periodistas.
-- **Alcance masivo y digital** (Infobae, SDP Noticias, La Prensa, La Crónica, Publimetro): para que el mensaje llegue lejos y rápido a audiencias amplias.
+- **Alcance masivo y digital** (Infobae, SDP Noticias, La Prensa, La Crónica, Publimetro, La Razón): para que el mensaje llegue lejos y rápido a audiencias amplias.
 - **Negocios, política y análisis** (Forbes, El Economista, Expansión, Proceso): para hablarle a inversionistas, directivos y tomadores de decisiones.
 
 Además del medio, importa el **cómo**: una historia con valor periodístico, datos verificables, un vocero preparado y una estrategia de distribución que no termine el día de la publicación.
