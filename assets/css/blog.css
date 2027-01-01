@@ -72,3 +72,9 @@ img{max-width:100%;display:block}
 .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .foot b{color:var(--cream);font-weight:800}.foot .light{color:var(--cream)}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.card{transition:none}}
+.prose .perfil{display:flex;gap:22px;align-items:center;margin:44px 0 14px}
+.prose .perfil img{width:132px;height:164px;object-fit:cover;object-position:50% 20%;border-radius:8px;margin:0;flex:none;background:#E6E3DC}
+.prose .perfil h3{margin:0 0 4px}
+.prose .perfil .rol{margin:0;font-size:16px;line-height:1.45;color:var(--gray,#3A4452)}
+.prose .creditos{font-size:14px;line-height:1.6;color:#6b7380;border-top:1px solid #ddd;padding-top:18px;margin-top:40px}
+@media (max-width:560px){.prose .perfil img{width:96px;height:120px}}
